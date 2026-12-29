@@ -18,14 +18,14 @@
   };
 
   const renderTemplate = (template, context = {}) => {
-    twig({
+    Twig.twig({
       id: template,
       href: `templates/${template}.twig`,
       load: twig => {
         containerDiv.innerHTML = twig.render(context);
 
         if (!uiScriptLoaded) {
-          uiScript = document.createElement('script');
+          const uiScript = document.createElement('script');
           uiScript.src = 'js/ui.js';
 
           document.body.appendChild(uiScript);
@@ -51,7 +51,7 @@
     return githubData;
   };
 
-  fetchAllRequiredData = async () => {
+  const fetchAllRequiredData = async () => {
     const data = {};
 
     await fetch('assets/data.json')

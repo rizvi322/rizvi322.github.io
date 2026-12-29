@@ -38,19 +38,6 @@
   });
   // Ends Markdown experience details codes
 
-  // Scroll Magic codes - Disabled to use CSS sticky positioning instead
-  // const controller = new ScrollMagic.Controller();
-
-  // new ScrollMagic.Scene({
-  //   duration: `${(companies.length - 1) * 100}%`,
-  //   triggerElement: '.experience-heading',
-  //   triggerHook: 0
-  // })
-  //   .setPin('.experience-heading')
-  //   .addTo(controller);
-
-  // Ends Scroll Magic codes
-
   // Intersection observer codes with fallback
   // Feature detection for IntersectionObserver
   if (typeof IntersectionObserver !== 'undefined') {
